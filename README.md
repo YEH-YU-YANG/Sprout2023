@@ -1,7 +1,7 @@
 # 2023 Sprout-C Code
 
 ## Author
-```YYYeh``` from NTHU (National Tsibg Hua University)
+```YYYeh``` from NTHU (National Tsing Hua University)
 > Lecturer for Sprout 2022 C / C++ class <br>
 > Lecturer for Sprout 2023 C / C++ class
 
